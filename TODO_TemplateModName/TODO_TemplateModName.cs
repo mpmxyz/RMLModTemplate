@@ -1,4 +1,6 @@
 
+using System.Reflection;
+
 using Elements.Core;
 
 using FrooxEngine;
@@ -21,7 +23,7 @@ public class TODO_TemplateModName : ResoniteMod {
 
 	public override void OnEngineInit() {
 		Harmony harmony = new("TODO_TemplateRMLAuthorID.TODO_TemplateModName");
-		harmony.PatchAll();
+		harmony.PatchAll(Assembly.GetAssembly(typeof(TODO_TemplateModName)));
 	}
 
 	/// <summary>
